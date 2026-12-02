@@ -146,7 +146,7 @@ Physical connector types are translated to macOS Framebuffer Connector Types:
 ### Step 1: Obtaining `vbt.bin` from Live Linux
 The most reliable way to dump your motherboard's active VBT is through the Linux kernel's `i915` DRM debugfs interface.
 
-1. Boot your target PC with any Linux Live USB (Ubuntu, Fedora, Arch, Linux Mint).
+1. Boot your target PC with any Linux Live USB using Ventoy ([Guide](https://gist.github.com/5T33Z0/57b30386b31c8883e8f1603893accb19)).
 2. Open a terminal and verify `debugfs` is mounted:
    ```bash
    sudo mount -t debugfs none /sys/kernel/debug
